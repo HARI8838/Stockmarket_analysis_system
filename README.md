@@ -1,0 +1,1 @@
+This project is an end-to-end Stock Market Analysis System that collects, stores, analyzes, and visualizes stock market data. It leverages Python for data processing, SQL for efficient data storage and querying, and Power BI for creating interactive dashboards and business intelligence reports.
